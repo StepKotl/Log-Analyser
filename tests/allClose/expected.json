@@ -1,0 +1,24 @@
+{
+    "levels": {
+        "ERROR": 3,
+        "WARNING": 0,
+        "INFO": 0
+    },
+    "error logs": [
+        {
+            "time": "2026-01-01 10:32:46",
+            "level": "ERROR",
+            "message": "Database connection failed1"
+        },
+        {
+            "time": "2026-01-15 10:32:44",
+            "level": "ERROR",
+            "message": "Database connection failed2"
+        },
+        {
+            "time": "2026-01-15 10:32:45",
+            "level": "ERROR",
+            "message": "Database connection failed3"
+        }
+    ]
+}
